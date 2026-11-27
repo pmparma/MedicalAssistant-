@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# run artifacts (large) - they live under $WORK, not in the repo
+logs/*
+!logs/.gitkeep
+outputs/
+checkpoints/
+indexes/
+*.pt
+*.safetensors
+answers.jsonl

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "medllm"
+version = "0.1.0"
+description = "QLoRA medical fine-tuning and RAG for Qwen2.5-7B-Instruct"
+requires-python = ">=3.9"
+dependencies = [
+    "torch>=2.1",
+    "transformers>=4.44",
+    "peft>=0.12",
+    "bitsandbytes>=0.43",
+    "accelerate>=0.33",
+    "datasets>=2.20",
+]
+
+[project.optional-dependencies]
+pdf = ["pypdf>=4.0"]
+dev = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+include = ["medllm*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
